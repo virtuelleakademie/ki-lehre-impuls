@@ -1039,6 +1039,69 @@ Nach einer Stunde hat er mit Hilfe von KI einen Flyer erstellt. Der Flyer ist in
 </svg>
 </div>
 
+:::{.notes}
+T: Noch ein aktuelles Thema... 
+:::
+
+## Wasserzeichen in KI
+
+- Einige Firmen führen Markierung von KI-generierten Inhalten ein (u.a. aufgrund EU-AI-Act [@anthropic2026a]) 
+- z.B. SynthID-Algorithmus [@dathathri2024]
+
+![Grafik: Funktionsprinzip von LLM Textgenerierung ohne (oben) und mit SynthID-WasserzeicheN (mitte). Auswertung mittels Algorithmus unter Kenntnis des Schlüssels (unten). [@dathathri2024]](image-1.png)
+
+:::{.notes}
+- (Reminder) Funktionsprinzip LLM: Sage die Wahrscheinlichkeit möglicher nächster "Wörter" (Tokens) vorher.
+- Funkionsprinzip Watermarking: basierend auf...
+    - Kontext
+    - Schlüssel
+  ... beeinflusse die Auswahl zwischen ähnlich wahrscheinlichen "Wörtern"
+:::
+## Wasserzeichen in KI - Implikationen
+
+- Die Bewertung, ob ein Text das Wasserzeichen enthält, ist...
+    - nur mit Kenntnis des Schlüssels möglich
+        - d.h. im Moment auch anbieterspezifisch
+    - wahrscheinlichkeitsbasiert
+    - unklarer bei:
+        - kürzeren Texten
+        - Texten mit eingeschränkter Auswahl (z.B. Wahrheitsaussagen, Code)
+
+*Bemerkung: Dies ist ein anderer Ansatz, als ihn KI-Detektions-Software wie Pangram verfolgt. Letztere sucht hauptsächlich nach statistisch typischen KI-Formulierungen*
+
+## Wasserzeichen mit KI - aktuelle Landschaft
+
+*Stand September 2026*
+
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Modellfamilie (Firma)</th>
+      <th colspan="2">Wasserzeichen</th>
+      <th colspan="2">Erkennungstool</th>
+    </tr>
+    <tr>
+      <th>Text</th><th>Medien</th><th>Text</th><th>Medien</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Gemini (Google)</td><td>ja</td><td>ja</td><td>Pilottester</td><td>öffentlich</td></tr>
+    <tr><td>Claude (Anthropic)</td><td>ja</td><td>ja</td><td>**Pilottester**</td><td>öffentlich</td></tr>
+    <tr><td>GPT (OpenAI)</td><td>?</td><td>ja</td><td>nein</td><td>öffentlich</td></tr>
+    <tr><td>DeepSeek</td><td>?</td><td>?</td><td>nein</td><td>nein</td></tr>
+  </tbody>
+</table>
+
+:::{.notes}
+Note: Deepseek used a different watermarking algorithm. 
+Claude: Auch Bildungseinrichtungen. Evtl. bald BFH
+
+:::
+## Wasserzeichen entfernen
+
+- Bei Medien (Bild, Audio, Video): aufwendig aber möglich.
+- Bei Text: mit vergleichsweise geringerem Aufwand möglich. 
+
 ## Unsere Angebote
 ::::{.columns}
 :::{.column width="50%"}
@@ -1089,7 +1152,5 @@ Mögliche Fragen als Einstieg:
 - Diagnostik (die CLT-Kernfrage)
 - Ausblick auf fachspezifische Tools
 :::
-
-
 
 ## Bibliographie
