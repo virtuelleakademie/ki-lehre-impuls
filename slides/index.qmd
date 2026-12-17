@@ -146,11 +146,6 @@ Aktives Erinnern (=anstrengend) festigt Gelerntes.
 > **Studie von [@karpicke_critical_2008]** <br>
 > Probanden, die in einer Übungsphase wiederholt getestet wurden (aktives Erinnern), erinnerten später mehr als Probanden, die stattdessen das Material wiederholten (passives Verarbeiten).
 
-::: {style="position: absolute; bottom: 150px; right: 150px;"}
-[Begründung 2 überspringen >>](#zwischenfazit)
-:::
-
-
 :::{.notes}
 Da wird mir vielleicht niemand widersprechen. <br>
 Dennoch zwei Begründungen. <br>
