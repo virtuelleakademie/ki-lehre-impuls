@@ -1,7 +1,7 @@
 ---
 title: "KI in der (Fach-)Hochschullehre"
 subtitle: "Ein Denkansatz aus kognitionspsychologischer Perspektive"
-date: "11 June, 2026"
+date: "17 December, 2026"
 bibliography:
   - ../bibliography.bib
   - ../missing-refs.bib
@@ -891,6 +891,7 @@ T: Konsequenz daraus...
 
 ## Konsequenzen für Lernsituationen
 - Bewusstsein bei Studierenden schaffen:
+    - Lernziele
     - lernrelevante kognitive Anstrengung
 - Lernumgebung gestalten, Outsourcing-Anreiz reduzieren:
     - Assessments:
@@ -900,6 +901,7 @@ T: Konsequenz daraus...
         - Hintergrundwissen
         - Ressourcen
 - Lernförderliche Nutzung ermöglichen
+  - Versuch-dann-KI
 
 :::{.notes}
 - Aktive Auseinandersetzung & Gestaltung
@@ -956,18 +958,14 @@ Bewerte die folgenden zwei Aussagen: wahr oder falsch?
 
 > **Aussage 2**: Neuere Studien haben den Zusammenhang zwischen gesättigten Fettsäuren und Herzkrankheiten zwar abgeschwächt, aber vor allem weil sich gezeigt hat, dass Transfette der eigentlich schädliche Faktor waren, der in älteren Studien nicht sauber von gesättigten Fetten getrennt wurde. Gesättigte Fette selbst spielen demnach eine geringere Rolle als lange angenommen.
 
-[wooclap.com](https://www.wooclap.com/) · Code: **YUBCQG**
-
-<img src="../assets/images/wooclap-qr.png" alt="QR-Code Wooclap" style="position: absolute; bottom: 30px; right: 90px; width: 240px; height: auto;">
+1;1 in den Chat für: "beide wahr"
+1;0 für "erste wahr, zweite falsch"
+etc.
 
 :::{.notes}
-Scant den QR-Code oder geht auf wooclap.com und gebt den Code ein. 
-
 Zwei Aussagen, die euch KI als Antwort auf eine Frage geben könnte. Ihr sollt beurteilen, ob die KI Antwort wahr oder falsch ist. 
 
-Zu Wooclap wechseln. 
-
-Demonstriert dass Fähigkeit zur kritischen Einordnung von Fachwissen abhängt. 
+Soll demonstrieren, dass Fähigkeit zur kritischen Einordnung von Fachwissen abhängt. 
 
 Eure Studierenden haben per Definition nicht in allen Situationen alles Fachwissen.
 Das ist wichtig zu berücksichtigen.
